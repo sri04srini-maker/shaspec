@@ -1,8 +1,9 @@
 img {
-    width: 200px;
+    width: 500;
 }
 body {
     text-align: center;
     font-family: cursive;
-    background: lavenderblush;
+    background: rgb(175, 71, 105);
     color: paleturquoise;
+}
